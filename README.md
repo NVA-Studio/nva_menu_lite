@@ -1,4 +1,4 @@
-# nva menu
+# NVA Menu Lite
 
 A player menu for FiveM, written in Lua and drawn entirely with **nva_lib**:
 your own clean NUI instead of GTA's menu style. It brings the vMenu feature set
@@ -7,6 +7,25 @@ own permission system, and leaves moderation to EasyAdmin.
 
 > **Requires [nva_lib](https://nva-studio.store/products/lib-ui-library)**. It is free on the NVA Studio store. nva_menu does not draw anything itself; start `nva_lib` first.
 
+## Why is it free?
+
+NVA Menu Lite is built on [vMenu](https://github.com/TomGrobbe/vMenu) and [vMenu-lua](https://github.com/normal88/vMenu-lua),
+which are free community projects. So Lite is free and open source too, and it stays that way.
+
+**NVA Menu+** is a separate menu we wrote ourselves, for servers that want inventory, item, money, and job tools.
+
+| | Lite | Menu+ |
+|---|---|---|
+| Price | Free | $9.99 |
+| Code | Open source | Escrowed, config and bridge open |
+| Vehicles, weapons, outfits, characters, noclip | Yes | Yes |
+| Teleport to, bring, and spectate players | Yes | Yes |
+| Weather and time | Yes | Yes |
+| Open player inventories, give and take items | No | Yes |
+| Give money, set jobs and gangs | No | Yes |
+| Autopilot, teleport spots, and your own buttons | No | Yes |
+| Finds your server admins by itself | No | Yes |
+| Discord log for staff actions | No | Yes |
 
 ## At a glance
 

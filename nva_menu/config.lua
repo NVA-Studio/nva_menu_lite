@@ -7,7 +7,7 @@ Config.Menu = {
     key           = 'F1',              -- default key (players can rebind in GTA key settings)
     keyLabel      = 'Open nva menu',   -- label shown in the key binding settings
     command       = 'nvamenu',         -- /nvamenu also toggles the menu
-    title         = 'nva menu',
+    title         = 'NVA Menu Lite',
     position      = 'right',           -- 'right' or 'left' (players can change it in Client Preferences)
     lockedButtons = 'hide',            -- no-permission buttons and options: 'hide' = vMenu style, 'disable' = show greyed out
     keyHints      = true,              -- GTA key hints (Select / Back / Rotate) bottom-right while the menu is open
