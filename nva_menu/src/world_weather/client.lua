@@ -68,7 +68,8 @@ local function TeleportToCoords()
     if not text or text == '' then return end
 
     local numbers = {}
-    for n in text:gmatch('-?%d+%.?%d*') do numbers[#numbers + 1] = tonumber(n) end
+    -- always decimal numbers: a whole one (-980) crashes the game
+    for n in text:gmatch('-?%d+%.?%d*') do numbers[#numbers + 1] = tonumber(n) + 0.0 end
     local x, y, z = numbers[1], numbers[2], numbers[3]
     if not x or not y then
         NVA.Notify('~r~Type at least x and y, for example: 215.5 -810.2 30.7')
