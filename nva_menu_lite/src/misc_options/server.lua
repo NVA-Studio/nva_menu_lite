@@ -33,6 +33,8 @@ RegisterNetEvent('nva_menu:misc:clear', function(kind)
 
     local radius = tonumber(Config.Clear and Config.Clear.radius) or 100.0
     TriggerClientEvent('nva_menu:misc:doClear', -1, kind, pos, radius)
+    -- For scripts that keep things of their own on the ground: AddEventHandler('nva_menu:areaCleared', function(coords, radius, bucket) end)
+    if kind == 'area' then TriggerEvent('nva_menu:areaCleared', pos, radius, GetPlayerRoutingBucket(src)) end
     print(('[nva_menu_lite] %s (%d) cleared %s at %.0f, %.0f, %.0f'):format(GetPlayerName(src) or '?', src, LABEL[kind], pos.x, pos.y, pos.z))
     NVA.NotifyPlayer(src, ('Cleared %s within %d m.'):format(LABEL[kind], math.floor(radius)))
 end)
