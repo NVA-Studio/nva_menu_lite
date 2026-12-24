@@ -1,0 +1,11 @@
+HANDOFF.md
+NOTES.md
+dev-tools/
+Claude outputs/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+node_modules/

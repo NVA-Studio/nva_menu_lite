@@ -1,0 +1,148 @@
+-- Weapon categories. Shared so the server can check permissions for weapons given as inventory items.
+NvaWeaponCategories = {
+    {
+        name = "Handguns",
+        feature = "weapon_cat_handguns",
+        weapons = {
+            { name = "WEAPON_PISTOL",         label = "Pistol" },
+            { name = "WEAPON_COMBATPISTOL",   label = "Combat Pistol" },
+            { name = "WEAPON_APPISTOL",       label = "AP Pistol" },
+            { name = "WEAPON_PISTOL50",       label = "Pistol .50" },
+            { name = "WEAPON_SNSPISTOL",      label = "SNS Pistol" },
+            { name = "WEAPON_HEAVYPISTOL",    label = "Heavy Pistol" },
+            { name = "WEAPON_VINTAGEPISTOL",  label = "Vintage Pistol" },
+            { name = "WEAPON_MARKSMANPISTOL", label = "Marksman Pistol" },
+            { name = "WEAPON_REVOLVER",       label = "Heavy Revolver" },
+            { name = "WEAPON_DOUBLEACTION",   label = "Double Action Revolver" },
+            { name = "WEAPON_PISTOL_MK2",     label = "Pistol Mk II" },
+            { name = "WEAPON_SNSPISTOL_MK2",  label = "SNS Pistol Mk II" },
+            { name = "WEAPON_REVOLVER_MK2",   label = "Heavy Revolver Mk II" },
+            { name = "WEAPON_CERAMICPISTOL",  label = "Ceramic Pistol" },
+            { name = "WEAPON_NAVYREVOLVER",   label = "Navy Revolver" },
+            { name = "WEAPON_GADGETPISTOL",   label = "Perico Pistol" },
+            { name = "WEAPON_STUNGUN",        label = "Stun Gun" },
+            { name = "WEAPON_FLAREGUN",       label = "Flare Gun" },
+            { name = "WEAPON_RAYPISTOL",      label = "Up-n-Atomizer" },
+        }
+    },
+    {
+        name = "Assault Rifles",
+        feature = "weapon_cat_rifles",
+        weapons = {
+            { name = "WEAPON_ASSAULTRIFLE",       label = "Assault Rifle" },
+            { name = "WEAPON_CARBINERIFLE",       label = "Carbine Rifle" },
+            { name = "WEAPON_ADVANCEDRIFLE",      label = "Advanced Rifle" },
+            { name = "WEAPON_SPECIALCARBINE",     label = "Special Carbine" },
+            { name = "WEAPON_BULLPUPRIFLE",       label = "Bullpup Rifle" },
+            { name = "WEAPON_COMPACTRIFLE",       label = "Compact Rifle" },
+            { name = "WEAPON_ASSAULTRIFLE_MK2",   label = "Assault Rifle Mk II" },
+            { name = "WEAPON_CARBINERIFLE_MK2",   label = "Carbine Rifle Mk II" },
+            { name = "WEAPON_SPECIALCARBINE_MK2", label = "Special Carbine Mk II" },
+            { name = "WEAPON_BULLPUPRIFLE_MK2",   label = "Bullpup Rifle Mk II" },
+            { name = "WEAPON_MILITARYRIFLE",      label = "Military Rifle" },
+            { name = "WEAPON_HEAVYRIFLE",         label = "Heavy Rifle" },
+            { name = "WEAPON_TACTICALRIFLE",      label = "Service Carbine" },
+        }
+    },
+    {
+        name = "Shotguns",
+        feature = "weapon_cat_shotguns",
+        weapons = {
+            { name = "WEAPON_PUMPSHOTGUN",     label = "Pump Shotgun" },
+            { name = "WEAPON_SAWNOFFSHOTGUN",  label = "Sawed-Off Shotgun" },
+            { name = "WEAPON_ASSAULTSHOTGUN",  label = "Assault Shotgun" },
+            { name = "WEAPON_BULLPUPSHOTGUN",  label = "Bullpup Shotgun" },
+            { name = "WEAPON_MUSKET",          label = "Musket" },
+            { name = "WEAPON_HEAVYSHOTGUN",    label = "Heavy Shotgun" },
+            { name = "WEAPON_DBSHOTGUN",       label = "Double Barrel Shotgun" },
+            { name = "WEAPON_AUTOSHOTGUN",     label = "Sweeper Shotgun" },
+            { name = "WEAPON_PUMPSHOTGUN_MK2", label = "Pump Shotgun Mk II" },
+            { name = "WEAPON_COMBATSHOTGUN",   label = "Combat Shotgun" },
+        }
+    },
+    {
+        name = "Sub-/Light Machine Guns",
+        feature = "weapon_cat_machine_guns",
+        weapons = {
+            { name = "WEAPON_MICROSMG",      label = "Micro SMG" },
+            { name = "WEAPON_SMG",           label = "SMG" },
+            { name = "WEAPON_ASSAULTSMG",    label = "Assault SMG" },
+            { name = "WEAPON_COMBATPDW",     label = "Combat PDW" },
+            { name = "WEAPON_MACHINEPISTOL", label = "Machine Pistol" },
+            { name = "WEAPON_MINISMG",       label = "Mini SMG" },
+            { name = "WEAPON_SMG_MK2",       label = "SMG Mk II" },
+            { name = "WEAPON_MG",            label = "MG" },
+            { name = "WEAPON_COMBATMG",      label = "Combat MG" },
+            { name = "WEAPON_COMBATMG_MK2",  label = "Combat MG Mk II" },
+            { name = "WEAPON_GUSENBERG",     label = "Gusenberg Sweeper" },
+            { name = "WEAPON_RAYCARBINE",    label = "Unholy Hellbringer" },
+        }
+    },
+    {
+        name = "Sniper Rifles",
+        feature = "weapon_cat_snipers",
+        weapons = {
+            { name = "WEAPON_SNIPERRIFLE",       label = "Sniper Rifle" },
+            { name = "WEAPON_HEAVYSNIPER",       label = "Heavy Sniper" },
+            { name = "WEAPON_MARKSMANRIFLE",     label = "Marksman Rifle" },
+            { name = "WEAPON_HEAVYSNIPER_MK2",   label = "Heavy Sniper Mk II" },
+            { name = "WEAPON_MARKSMANRIFLE_MK2", label = "Marksman Rifle Mk II" },
+            { name = "WEAPON_PRECISIONRIFLE",    label = "Precision Rifle" },
+        }
+    },
+    {
+        name = "Heavy Weapons",
+        feature = "weapon_cat_heavy",
+        weapons = {
+            { name = "WEAPON_RPG",                   label = "RPG" },
+            { name = "WEAPON_GRENADELAUNCHER",       label = "Grenade Launcher" },
+            { name = "WEAPON_GRENADELAUNCHER_SMOKE", label = "Smoke Grenade Launcher" },
+            { name = "WEAPON_MINIGUN",               label = "Minigun" },
+            { name = "WEAPON_FIREWORK",              label = "Firework Launcher" },
+            { name = "WEAPON_RAILGUN",               label = "Railgun" },
+            { name = "WEAPON_HOMINGLAUNCHER",        label = "Homing Launcher" },
+            { name = "WEAPON_COMPACTLAUNCHER",       label = "Compact Grenade Launcher" },
+            { name = "WEAPON_RAYMINIGUN",            label = "Widowmaker" },
+            { name = "WEAPON_EMPLAUNCHER",           label = "Compact EMP Launcher" },
+        }
+    },
+    {
+        name = "Throwables",
+        feature = "weapon_cat_throwables",
+        weapons = {
+            { name = "WEAPON_GRENADE",      label = "Grenade" },
+            { name = "WEAPON_STICKYBOMB",   label = "Sticky Bomb" },
+            { name = "WEAPON_PROXMINE",     label = "Proximity Mine" },
+            { name = "WEAPON_BZGAS",        label = "BZ Gas" },
+            { name = "WEAPON_MOLOTOV",      label = "Molotov Cocktail" },
+            { name = "WEAPON_SMOKEGRENADE", label = "Tear Gas" },
+            { name = "WEAPON_PIPEBOMB",     label = "Pipe Bomb" },
+            { name = "WEAPON_FLARE",        label = "Flare" },
+            { name = "WEAPON_BALL",         label = "Baseball" },
+            { name = "WEAPON_SNOWBALL",     label = "Snowball" },
+        }
+    },
+    {
+        name = "Melee",
+        feature = "weapon_cat_melee",
+        weapons = {
+            { name = "WEAPON_KNIFE",         label = "Knife" },
+            { name = "WEAPON_NIGHTSTICK",    label = "Nightstick" },
+            { name = "WEAPON_HAMMER",        label = "Hammer" },
+            { name = "WEAPON_BAT",           label = "Baseball Bat" },
+            { name = "WEAPON_CROWBAR",       label = "Crowbar" },
+            { name = "WEAPON_GOLFCLUB",      label = "Golf Club" },
+            { name = "WEAPON_BOTTLE",        label = "Broken Bottle" },
+            { name = "WEAPON_DAGGER",        label = "Antique Cavalry Dagger" },
+            { name = "WEAPON_HATCHET",       label = "Hatchet" },
+            { name = "WEAPON_KNUCKLE",       label = "Knuckle Dusters" },
+            { name = "WEAPON_MACHETE",       label = "Machete" },
+            { name = "WEAPON_FLASHLIGHT",    label = "Flashlight" },
+            { name = "WEAPON_SWITCHBLADE",   label = "Switchblade" },
+            { name = "WEAPON_POOLCUE",       label = "Pool Cue" },
+            { name = "WEAPON_WRENCH",        label = "Pipe Wrench" },
+            { name = "WEAPON_BATTLEAXE",     label = "Battle Axe" },
+            { name = "WEAPON_STONE_HATCHET", label = "Stone Hatchet" },
+        }
+    }
+}
