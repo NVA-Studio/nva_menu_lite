@@ -1,6 +1,6 @@
 # Credits
 
-nva_menu uses code from two other projects. Their authors keep the credit for that code.
+nva_menu_lite uses code from two other projects. Their authors keep the credit for that code.
 
 ## vMenu, by Tom Grobbe (Vespura)
 
@@ -11,11 +11,11 @@ nva_menu uses code from two other projects. Their authors keep the credit for th
 ## vMenu-lua, by normal88 ("Normal", VSX Studio)
 
 - Project: https://github.com/normal88/vMenu-lua
-- A full Lua rewrite of vMenu. nva_menu's feature menus started from vMenu-lua commit `0700b55` (26 Oct 2026).
+- A full Lua rewrite of vMenu. nva_menu_lite's feature menus started from vMenu-lua commit `0700b55` (26 Oct 2026).
 
 ## Files that come from vMenu-lua
 
-Each of these files starts with a short header naming the original file and what was changed for nva_menu.
+Each of these files starts with a short header naming the original file and what was changed for nva_menu_lite.
 
 - `src/player_options/PlayerOptions.lua`, `PlayerAppearance.lua`, `MpPedCustomization.lua`
 - `src/vehicle_options/VehicleSpawner.lua`, `SavedVehicles.lua`, `VehicleOptions.lua`
@@ -56,4 +56,4 @@ logic credited above).
 - `licenses/vMenu-LICENSE-GPL-3.0.md`: vMenu's license since 2 August 2026 (GPL-3.0-or-later).
   The C# vMenu parts listed above come from a GPL-3.0 version.
 
-nva_menu is free and is not to be sold. It is not affiliated with vMenu or vMenu-lua.
+nva_menu_lite is free and is not to be sold. It is not affiliated with vMenu or vMenu-lua.

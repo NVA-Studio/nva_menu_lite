@@ -89,7 +89,7 @@ local root = nil
 
 function NVA.RegisterButton(def)
     if type(def) ~= 'table' or not def.id or type(def.menu) ~= 'function' then
-        print('[nva_menu] invalid button registration (needs id and a menu function)')
+        print('[nva_menu_lite] invalid button registration (needs id and a menu function)')
         return
     end
     for i, existing in ipairs(buttons) do
@@ -122,7 +122,7 @@ function NVA.AddLink(menu, label, description, allowed, getSubmenu)
     end
     local ok, submenu = pcall(getSubmenu)
     if not ok or not submenu then
-        print(('[nva_menu] could not build "%s": %s'):format(label, tostring(submenu)))
+        print(('[nva_menu_lite] could not build "%s": %s'):format(label, tostring(submenu)))
         return nil
     end
     local item = MenuItem:New(label, description)
@@ -166,7 +166,7 @@ RegisterNetEvent('nva_menu:access', function(map)
         -- restore saved player options (god mode etc.) that the player is allowed to use
         if PlayerOptionsMenu and PlayerOptionsMenu.LoadSettings then
             local ok, err = pcall(PlayerOptionsMenu.LoadSettings)
-            if not ok then print('[nva_menu] PlayerOptions.LoadSettings: ' .. tostring(err)) end
+            if not ok then print('[nva_menu_lite] PlayerOptions.LoadSettings: ' .. tostring(err)) end
         end
         NVA.Prefs.Apply()
     end
@@ -190,7 +190,7 @@ end)
 -- ---------------------------------------------------------------------------
 function NVA.ToggleMenu()
     if GetResourceState('nva_lib') ~= 'started' then
-        NVA.Notify('~r~nva_menu: nva_lib is not running.')
+        NVA.Notify('~r~nva_menu_lite: nva_lib is not running.')
         return
     end
 

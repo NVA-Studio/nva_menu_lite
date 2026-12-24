@@ -213,7 +213,7 @@ local function FeatureFor(permission)
     local feature = NVA.VMENU_MAP[permission]
     if not feature and not warned[permission] then
         warned[permission] = true
-        print(('[nva_menu] vMenu permission "%s" is not mapped to a feature; it is denied.'):format(tostring(permission)))
+        print(('[nva_menu_lite] vMenu permission "%s" is not mapped to a feature; it is denied.'):format(tostring(permission)))
     end
     return feature
 end

@@ -25,7 +25,7 @@ Config.Perms = {
     -- MASTER SWITCH
     --   false = everything is open to everyone (testing / fun)
     --   true  = each feature below uses its own `perm` setting
-    enabled = false,
+    enabled = true,
 
     -- Optional: anyone with this ACE node passes EVERY check (handy for owners).
     -- server.cfg:  add_ace group.admin nva.all allow
@@ -180,9 +180,9 @@ Config.Inventory = {
 -- ---------------------------------------------------------------------------
 Config.World = {
     -- 'auto': with qb-weathersync or Renewed-Weathersync (Qbox), the Weather and Time menus control it. With
-    -- another weather script (cd_easytime, vSync...) nva_menu leaves the time and weather to it and hides
+    -- another weather script (cd_easytime, vSync...) nva_menu_lite leaves the time and weather to it and hides
     -- those menus: two scripts setting the clock make the sky flicker between day and night.
-    -- true = always nva_menu's own clock and weather, false = never.
+    -- true = always nva_menu_lite's own clock and weather, false = never.
     sync                  = 'auto',
     startHour             = 9,        -- time when the server starts
     minuteDuration        = 2000,     -- real milliseconds per in-game minute (GTA default 2000)

@@ -4,7 +4,7 @@
 -- Reading player positions on the server needs OneSync (on by default).
 
 local function log(msg)
-    print('[nva_menu] ' .. msg)
+    print('[nva_menu_lite] ' .. msg)
 end
 
 -- A player's name as other players see it: GTA formatting codes (~r~, ~h~, ...) removed, so nobody

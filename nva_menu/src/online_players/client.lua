@@ -99,7 +99,7 @@ local function exclusive(fn)
         busy = false
         if not ok then
             DoScreenFadeIn(0) -- never leave the screen black
-            print(('[nva_menu] online_players error: %s'):format(tostring(err)))
+            print(('[nva_menu_lite] online_players error: %s'):format(tostring(err)))
         end
     end)
     return true

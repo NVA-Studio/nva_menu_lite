@@ -37,7 +37,7 @@ local DYNAMIC_POOL = {
 local PRESET_HOURS = { [0] = true, [3] = true, [6] = true, [9] = true, [12] = true, [15] = true, [18] = true, [21] = true }
 
 local function log(msg)
-    print('[nva_menu] ' .. msg)
+    print('[nva_menu_lite] ' .. msg)
 end
 
 local function nameOf(src)

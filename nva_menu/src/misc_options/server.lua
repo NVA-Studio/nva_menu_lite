@@ -33,7 +33,7 @@ RegisterNetEvent('nva_menu:misc:clear', function(kind)
 
     local radius = tonumber(Config.Clear and Config.Clear.radius) or 100.0
     TriggerClientEvent('nva_menu:misc:doClear', -1, kind, pos, radius)
-    print(('[nva_menu] %s (%d) cleared %s at %.0f, %.0f, %.0f'):format(GetPlayerName(src) or '?', src, LABEL[kind], pos.x, pos.y, pos.z))
+    print(('[nva_menu_lite] %s (%d) cleared %s at %.0f, %.0f, %.0f'):format(GetPlayerName(src) or '?', src, LABEL[kind], pos.x, pos.y, pos.z))
     NVA.NotifyPlayer(src, ('Cleared %s within %d m.'):format(LABEL[kind], math.floor(radius)))
 end)
 

@@ -93,7 +93,7 @@ if IsDuplicityVersion() then
                     ctx.roles[tostring(role)] = true
                 end
             elseif not ok then
-                print(('[nva_menu] discordRoleProvider error: %s'):format(tostring(result)))
+                print(('[nva_menu_lite] discordRoleProvider error: %s'):format(tostring(result)))
             end
         end
         return ctx.roles

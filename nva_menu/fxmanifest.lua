@@ -1,13 +1,13 @@
--- nva_menu is open source under GPL-3.0. It is based on vMenu (Tom Grobbe) and vMenu-lua (normal88): see CREDITS.md.
+-- nva_menu_lite is open source under GPL-3.0. It is based on vMenu (Tom Grobbe) and vMenu-lua (normal88): see CREDITS.md.
 
 fx_version 'cerulean'
 game 'gta5'
 lua54 'yes'
 
-name 'nva_menu'
+name 'nva_menu_lite'
 author 'NVA Studio'
 description 'vMenu-style player menu drawn by nva_lib.'
-version '3.6.0'
+version '3.7.0'
 
 dependency 'nva_lib'
 

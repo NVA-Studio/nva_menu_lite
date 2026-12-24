@@ -5,7 +5,7 @@ your own clean NUI instead of GTA's menu style. It brings the vMenu feature set
 (spawning and tuning cars, weapons, peds, MP characters, saved everything, time and weather) with its
 own permission system, and leaves moderation to EasyAdmin.
 
-> **Requires [nva_lib](https://nva-studio.store/products/lib-ui-library)**. It is free on the NVA Studio store. nva_menu does not draw anything itself; start `nva_lib` first.
+> **Requires [nva_lib](https://nva-studio.store/products/lib-ui-library)**. It is free on the NVA Studio store. nva_menu_lite does not draw anything itself; start `nva_lib` first.
 
 ## Why is it free?
 
@@ -35,7 +35,7 @@ which are free community projects. So Lite is free and open source too, and it s
 | Menus | **80**, counted by walking the whole menu tree |
 | Permission entries (`Config.Features`) | **79**, each one ACE and/or Discord based |
 | vMenu permission names understood | **134**, so an existing vMenu `permissions.cfg` can keep working |
-| Lua | **~20,000 lines** in 48 files, based on vMenu-lua (see `nva_menu/CREDITS.md`) |
+| Lua | **~20,000 lines** in 48 files, based on vMenu-lua (see `nva_menu_lite/CREDITS.md`) |
 
 ## Features
 
@@ -86,18 +86,18 @@ location display (street and area), hide HUD, and client preferences (menu side,
 
 ## Install
 
-1. Put `nva_lib` and the inner `nva_menu` folder (the one with `fxmanifest.lua`) in your server's `resources`.
+1. Put `nva_lib` and the inner `nva_menu_lite` folder (the one with `fxmanifest.lua`) in your server's `resources`.
 2. `server.cfg`:
    ```
    ensure nva_lib
-   ensure nva_menu
+   ensure nva_menu_lite
    ```
 3. Give yourself access, for example:
    ```
    add_ace group.admin nva.all allow
    add_principal identifier.license:<your license> group.admin
    ```
-   Or set `Config.Perms.enabled = false` in `nva_menu/config.lua` while testing.
+   Or set `Config.Perms.enabled = false` in `nva_menu_lite/config.lua` while testing.
 4. In game: **F1** (or `/nvamenu`) opens the menu, **F2** toggles noclip. Players can rebind both in
    GTA Settings > Key Bindings > FiveM.
 
@@ -106,7 +106,7 @@ vehicles that may be far away.
 
 ## Permissions
 
-Everything is in `nva_menu/config.lua`:
+Everything is in `nva_menu_lite/config.lua`:
 
 - `Config.Perms.enabled`: master switch. `false` opens everything to everyone.
 - `Config.Perms.allAce`: one ACE node that passes every check (default `nva.all`).
@@ -122,23 +122,25 @@ Everything is in `nva_menu/config.lua`:
 ## Saved data
 
 Saves are stored on each player's PC with FiveM's KVP, which is tied to the resource name.
-**Don't rename the `nva_menu` resource**, or players lose their saves.
+**Don't rename the `nva_menu_lite` resource**, or players lose their saves.
+
+Already running the older `nva_menu`? Keep the folder named `nva_menu` if you want players to keep their saves.
 
 ## Framework support
 
-nva_menu works on standalone, vMenu-style, QBox, QBCore, and ESX servers. With `qb-weathersync` or
+nva_menu_lite works on standalone, vMenu-style, QBox, QBCore, and ESX servers. With `qb-weathersync` or
 `Renewed-Weathersync` running, its weather and time menus control that script, so nothing fights over the
 clock. Discord roles work through `Badger_Discord_API`.
 
 ## Credits and license
 
-nva_menu is based on [vMenu](https://github.com/TomGrobbe/vMenu) by Tom Grobbe (Vespura) and
+nva_menu_lite is based on [vMenu](https://github.com/TomGrobbe/vMenu) by Tom Grobbe (Vespura) and
 [vMenu-lua](https://github.com/normal88/vMenu-lua) by normal88. Every file that comes from them says so at
-the top, with what was changed. The full list is in [`nva_menu/CREDITS.md`](nva_menu/CREDITS.md).
+the top, with what was changed. The full list is in [`nva_menu_lite/CREDITS.md`](nva_menu_lite/CREDITS.md).
 
 Released under GPL-3.0 (see [`LICENSE`](LICENSE)). Not affiliated with vMenu or vMenu-lua.
 
-`nva_lib` and `nva_inventory` are separate NVA Studio resources with their own licenses. nva_menu only calls
+`nva_lib` and `nva_inventory` are separate NVA Studio resources with their own licenses. nva_menu_lite only calls
 them while they run, and none of their code is in this repository.
 
 The NVA Studio name and logo are not covered by the GPL. If you share a changed version, give it your own name.
