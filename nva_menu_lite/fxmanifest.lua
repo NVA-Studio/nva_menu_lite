@@ -7,7 +7,7 @@ lua54 'yes'
 name 'nva_menu_lite'
 author 'NVA Studio'
 description 'vMenu-style player menu drawn by nva_lib.'
-version '3.7.1'
+version '3.7.2'
 
 dependency 'nva_lib'
 
