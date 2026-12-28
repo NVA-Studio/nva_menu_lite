@@ -14,6 +14,7 @@ local NO_PERMISSION = 'You do not have permission to use this.'
 -- Notifications
 -- ---------------------------------------------------------------------------
 function NVA.Notify(msg)
+    msg = Locale and Locale.Translate(msg) or msg
     BeginTextCommandThefeedPost('STRING')
     AddTextComponentSubstringPlayerName(msg)
     EndTextCommandThefeedPostTicker(false, false)

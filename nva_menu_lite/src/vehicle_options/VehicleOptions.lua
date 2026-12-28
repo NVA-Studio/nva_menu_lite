@@ -1917,7 +1917,7 @@ Citizen.CreateThread((function()
                 SetTextOutline()
                 SetTextCentre(true)
                 SetTextEntry("STRING")
-                AddTextComponentString(string.format("Engine: %.0f | Body: %.0f | Tank: %.0f", health, body, tank))
+                AddTextComponentString(string.format(Locale.Translate("Engine: %.0f | Body: %.0f | Tank: %.0f"), health, body, tank))
                 DrawText(0.5, 0.95)
             end
         end

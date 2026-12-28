@@ -34,6 +34,20 @@ add_principal identifier.license:<your_license> group.admin
 
 ---
 
+## Languages
+
+The menu is available in English, Spanish, Portuguese, French, German, Italian, Dutch, Polish and Turkish.
+
+Add one line to `server.cfg` (needs the latest `nva_lib`):
+
+```
+setr nva_locale es
+```
+
+Codes: `en`, `es`, `pt`, `fr`, `de`, `it`, `nl`, `pl`, `tr`. Or set `Config.Locale` in `nva_lib`. To change a translation, edit `locales/<code>.json`.
+
+Weapon, attachment and tint names, walking styles, ped and cloud names, keybind names and map blip names stay in English.
+
 ## Default Keybinds & Commands
 
 | Key / Command | Action |

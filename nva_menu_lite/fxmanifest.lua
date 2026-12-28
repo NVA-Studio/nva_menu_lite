@@ -7,7 +7,8 @@ lua54 'yes'
 name 'nva_menu_lite'
 author 'NVA Studio'
 description 'vMenu-style player menu drawn by nva_lib.'
-version '3.7.2'
+version '3.8.0'
+nva_locales 'yes'
 
 dependency 'nva_lib'
 
@@ -75,4 +76,13 @@ server_scripts {
     'src/world_weather/server.lua',
     'src/misc_options/server.lua',
     'src/weapon_options/server.lua',
+}
+
+-- translations (language: setr nva_locale in server.cfg)
+files {
+    'locales/*.json',
+}
+
+escrow_ignore {
+    'locales/*.json',
 }

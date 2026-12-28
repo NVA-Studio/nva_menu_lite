@@ -759,7 +759,7 @@ local function DrawHints()
             ScaleformMovieMethodAddParamInt(slot)
             ScaleformMovieMethodAddParamTextureNameString(button)
             BeginTextCommandScaleformString('STRING')
-            AddTextComponentSubstringPlayerName(text)
+            AddTextComponentSubstringPlayerName(Locale and Locale.Translate(text) or text)
             EndTextCommandScaleformString()
             EndScaleformMovieMethod()
             slot = slot + 1
